@@ -1,0 +1,150 @@
+body{
+    background-color: brown;
+}
+
+
+#page{
+    width:95% ;
+    height: 1200px ;
+    background-color:bisque ;
+    /* margin: 0 auto; */
+}
+
+#header{
+    width:100% ;
+    height: 300px ;
+    background-color:rgb(240, 228, 212) ;
+
+}
+
+.logo{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    float: right;
+    margin-top: 15px;
+    margin-right: 15px;
+}
+
+h1{
+    float: right;
+    margin-top: 140px ;
+    margin-right: -103px;
+}
+
+.ads{
+    width: 60%;
+    height: 50%;
+    margin-top: 20px;
+}
+
+#header ol{
+    list-style:  none;
+    margin-top: 38px;
+}
+
+#header ol li{
+    border : 1px solid black;
+    /* display: inline-block; */
+    float: left;
+    padding: 25px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#header ol li:hover{
+    background-color: brown;
+    color: chartreuse;
+}
+
+#content{
+    width:100% ;
+    height: 600px;
+    background-color:rgb(240, 228, 212) ;
+}
+
+.right{
+    width:25% ;
+    height: 100% ;
+    /* background-color: rgb(255, 255, 255); */
+    float: right;
+}
+
+.right ol{
+    list-style: none;
+    padding: 0;
+}
+
+.right ol li{
+    padding: 25px;
+    font-size: 35px;
+
+}
+
+.right ol li:hover{
+    background-color: brown;
+    color: azure;
+}
+
+.left{
+    width:75% ;
+    height:100% ;
+    /* border: 1px solid black; */
+    float: left;
+    overflow: auto;
+}
+
+.block{
+    width: 200px;
+    height: 250px;
+    background-color: rgb(249, 207, 143);
+    float: left;
+    margin: 5px;
+}
+.nas{
+    width: 100%;
+    height: 100px;
+    overflow: auto;
+}
+.block img{
+    width: 100%;
+    height: 150px;
+}
+
+#footer{
+    width:100% ;
+    height: 300px;
+    background-color:antiquewhite ;
+}
+
+.fright{
+    /* width:calc(100% / 3 ) ; */
+    width: 30%;
+    height: 100%;
+    background-color:burlywood ;
+    float: right;
+}
+
+.fcenter{
+    /* width:calc(100% / 3 ) ; */
+    width: 40%;
+    height: 100%;
+    background-color:burlywood ;
+    float: right;
+}
+
+.fleft{
+    /* width:calc(100% / 3 ) ; */
+    width: 30%;
+    height: 100%;
+    background-color:burlywood ;
+    float: left;
+}
+
+.fright img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: block;
+    margin-top: 3PX;
+}
